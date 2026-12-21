@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@theme { --font-sans: "Manrope", sans-serif; --font-display: "Sora", sans-serif; --color-navy: #070b1f; }
+html { scroll-behavior: smooth; color-scheme: dark; }
+body { @apply bg-navy font-sans text-slate-200 antialiased;
+  background-image: radial-gradient(60rem 40rem at 80% -5%, #3b1d7a55, transparent), radial-gradient(50rem 35rem at 0% 20%, #0b3c9b44, transparent); }
+h1,h2,h3 { @apply font-display text-white; }
+section { scroll-margin-top: 5rem; }
+.glass { @apply rounded-3xl border border-white/10 bg-white/[0.04] backdrop-blur-xl; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 font-bold transition hover:brightness-125 disabled:cursor-not-allowed disabled:opacity-40; }
+:focus-visible { outline: 2px solid #60a5fa; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .animate-spin { animation: none; } }
